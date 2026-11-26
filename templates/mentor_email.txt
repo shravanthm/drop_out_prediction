@@ -1,0 +1,22 @@
+Dear {{ mentor_name }},
+
+The academic early-warning system has flagged your mentee, {{ student_name }} (ID: {{ student_id }}), for review following {{ internal_name }} evaluations.
+
+Risk Classification: {{ risk_tier }} (Flagged in {{ persistence_count }} cycle(s))
+Trend: {{ trend }}
+Key Metrics: Attendance: {{ attendance }}% | Math: {{ math }} | English: {{ english }} | Science: {{ science }}
+
+Primary Contributing Factors:
+{% for factor in top_factors %}
+- {{ factor }}
+{% endfor %}
+
+Recommended Action:
+- Please schedule an individual mentoring meeting before {{ follow_up_date }}.
+- Review attendance patterns and academic obstacles.
+- Record the intervention outcome in the Mentorship portal.
+
+Student Contact: {{ student_email }}
+
+Best regards,
+Academic Support Cell

@@ -1,0 +1,20 @@
+Dear {{ student_name }},
+
+We are reaching out from the Academic Support Team. Based on your recent evaluation in {{ internal_name }}, our learning analytics system noted a few areas where additional support could help you succeed this semester.
+
+Key observations:
+{% for factor in top_factors %}
+- {{ factor }}
+{% endfor %}
+
+Recommended next steps:
+1. Schedule a 15-minute 1-on-1 counseling session with your faculty mentor.
+2. Attend the department remedial sessions and access digital library materials.
+3. Simply reply directly to this email to share any personal, academic, or health constraints affecting your coursework. Your response will go directly to your mentor.
+
+Assigned Mentor: {{ mentor_name }} ({{ mentor_email }})
+
+We believe in your potential and are here to support you.
+
+Warm regards,
+Academic Mentorship Cell

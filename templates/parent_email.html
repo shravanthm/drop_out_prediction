@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #24292e; margin: 0; padding: 20px; }
+  .card { max-width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #d1d5da; border-radius: 8px; padding: 24px; }
+  .header { border-bottom: 2px solid #0366d6; padding-bottom: 12px; margin-bottom: 16px; }
+  .header h2 { margin: 0; color: #0366d6; font-size: 20px; }
+  .contact-box { background: #f6f8fa; border: 1px solid #e1e4e8; border-radius: 6px; padding: 14px; margin: 16px 0; }
+  .footer { margin-top: 24px; font-size: 12px; color: #6a737d; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h2>Student Academic Progress Advisory</h2>
+  </div>
+  <p>Dear Parent / Guardian of {{ student_name }},</p>
+  <p>We are writing to share a brief academic progress update regarding your ward, <strong>{{ student_name }}</strong>, following recent <strong>{{ internal_name }}</strong> academic reviews.</p>
+  
+  <p>Our academic mentoring team has observed that {{ student_name }} is experiencing academic challenges that may require additional guidance and support at home and in college:</p>
+
+  <ul>
+    {% for factor in top_factors %}
+    <li>{{ factor }}</li>
+    {% endfor %}
+  </ul>
+
+  <p>We believe that close coordination between parents and faculty is the best way to help students regain confidence and improve their performance.</p>
+
+  <div class="contact-box">
+    <strong>Faculty Mentor Contact Information:</strong><br>
+    Mentor Name: <strong>{{ mentor_name }}</strong><br>
+    Email: <a href="mailto:{{ mentor_email }}">{{ mentor_email }}</a><br>
+    <em>Please feel free to connect with the mentor to discuss how we can work together to support {{ student_name }}.</em>
+  </div>
+
+  <p>Thank you for your partnership in your ward's education.</p>
+  <p>Warm regards,<br><strong>Department of Academic Affairs</strong></p>
+  <div class="footer">Confidential Parental Advisory • College Academic Mentorship Cell</div>
+</div>
+</body>
+</html>

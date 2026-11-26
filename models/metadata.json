@@ -1,0 +1,71 @@
+{
+  "training_date": "2026-11-26T08:12:58.454669+00:00",
+  "sklearn_version": "1.7.2",
+  "dataset_name": "training.csv",
+  "data_sha256": "0b1df5c1ec56b47d3396763f06ca48e5d5d3ea30789934e5dbe67a73f8eca1ae",
+  "feature_columns": [
+    "Grade_Math",
+    "Grade_English",
+    "Grade_Science",
+    "Sports",
+    "Extra_Courses",
+    "Certificates",
+    "Study_Hours",
+    "Extra_Curriculum",
+    "Internet_Access",
+    "Attendance_Percent"
+  ],
+  "decision_threshold": 0.4,
+  "classification_metrics": {
+    "cross_validation": {
+      "cv_precision_mean": 0.8514,
+      "cv_recall_mean": 0.8456,
+      "cv_f1_mean": 0.8456,
+      "cv_roc_auc_mean": 0.982,
+      "cv_pr_auc_mean": 0.9541
+    },
+    "test_set": {
+      "threshold": 0.4,
+      "precision": 0.9688,
+      "recall": 0.9394,
+      "f1": 0.9538,
+      "roc_auc": 0.9981,
+      "pr_auc": 0.9949,
+      "confusion_matrix": [
+        [
+          96,
+          1
+        ],
+        [
+          2,
+          31
+        ]
+      ]
+    }
+  },
+  "regression_metrics": {
+    "test_mse": 9.4703,
+    "test_r2": 0.9471
+  },
+  "baseline_comparison": {
+    "logistic_regression_cv": {
+      "cv_precision_mean": 0.8638,
+      "cv_recall_mean": 1.0,
+      "cv_f1_mean": 0.9266,
+      "cv_roc_auc_mean": 0.9991,
+      "cv_pr_auc_mean": 0.9975
+    }
+  },
+  "feature_importances": {
+    "Grade_Math": 0.2722,
+    "Grade_English": 0.1965,
+    "Grade_Science": 0.2741,
+    "Sports": 0.0082,
+    "Extra_Courses": 0.0232,
+    "Certificates": 0.0256,
+    "Study_Hours": 0.02,
+    "Extra_Curriculum": 0.0072,
+    "Internet_Access": 0.0066,
+    "Attendance_Percent": 0.1664
+  }
+}

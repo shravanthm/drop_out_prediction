@@ -1,0 +1,50 @@
+Student_ID,Student_Name,Email,Grade_Math,Grade_English,Grade_Science,Extra_Courses,Certificates,Sports,Study_Hours,Extra_Curriculum,Internet_Access,Attendance_Percent,Mentor_Name,Mentor_Email,Parent_Email
+1001,Aarav Mehta,aarav.mehta@student.example.com,44,67,21,3,7,0,1.1,0,0,100,Prof. Manjunath,mentor.manjunath@example.com,parent.aarav.mehta@example.com
+1002,Amit Mehta,amit.mehta@student.example.com,83,81,63,0,1,0,0.6,0,0,6,Prof. Manjunath,mentor.manjunath@example.com,parent.amit.mehta@example.com
+1003,Aanya Sharma,aanya.sharma@student.example.com,81,11,69,4,2,0,1.4,1,0,55,Dr Rahul Poojary,mentor.manjunath@example.com,parent.aanya.sharma@example.com
+1004,Vishal Patel,vishal.patel@student.example.com,22,14,40,0,2,0,5.8,0,0,56,Prof. Manjunath,mentor.manjunath@example.com,parent.vishal.patel@example.com
+1005,Isha Iyer,isha.iyer@student.example.com,65,76,15,3,7,0,1.5,0,0,66,Prof. Mani,mentor.manjunath@example.com,parent.isha.iyer@example.com
+1006,Sameer Agarwal,sameer.agarwal@student.example.com,45,46,20,1,4,1,2.9,0,1,87,Prof. Manjunath,mentor.manjunath@example.com,parent.sameer.agarwal@example.com
+1007,Diya Patel,diya.patel@student.example.com,71,23,56,4,1,1,4.4,1,1,79,Prof. Manjunath,mentor.manjunath@example.com,parent.diya.patel@example.com
+1008,Ananya Gupta,ananya.gupta@student.example.com,5,71,95,2,4,1,1.9,1,0,64,Dr Rahul Poojary,mentor.manjunath@example.com,parent.ananya.gupta@example.com
+1009,Harsh Iyer,harsh.iyer@student.example.com,97,39,86,4,3,0,2.5,0,0,47,Dr Rahul Poojary,mentor.manjunath@example.com,parent.harsh.iyer@example.com
+1010,Vishal Singh,vishal.singh@student.example.com,85,23,14,0,5,0,4.0,1,0,78,Shravanth,mentor.manjunath@example.com,parent.vishal.singh@example.com
+1011,Richa Patel,richa.patel@student.example.com,89,72,23,3,2,0,2.9,1,1,41,Prof. Manjunath,mentor.manjunath@example.com,parent.richa.patel@example.com
+1012,Sameer Singh,sameer.singh@student.example.com,66,24,31,4,4,0,5.2,0,0,60,Prof. Mani,mentor.manjunath@example.com,parent.sameer.singh@example.com
+1013,Rahul Singh,rahul.singh@student.example.com,76,79,28,1,1,0,2.4,0,0,100,Dr Rahul Poojary,mentor.manjunath@example.com,parent.rahul.singh@example.com
+1014,Vikram Gupta,vikram.gupta@student.example.com,69,82,89,5,6,0,3.0,1,0,27,Shravanth,mentor.manjunath@example.com,parent.vikram.gupta@example.com
+1015,Manish Joshi,manish.joshi@student.example.com,8,83,84,2,6,0,4.4,0,0,50,Dr Rahul Poojary,mentor.manjunath@example.com,parent.manish.joshi@example.com
+1016,Siddharth Reddy,siddharth.reddy@student.example.com,43,82,87,4,3,1,3.3,0,1,79,Prof Harsha,mentor.manjunath@example.com,parent.siddharth.reddy@example.com
+1017,Amit Gupta,amit.gupta@student.example.com,29,70,46,5,1,0,2.0,0,1,77,Prof. Manjunath,mentor.manjunath@example.com,parent.amit.gupta@example.com
+1018,Aniket Sharma,aniket.sharma@student.example.com,53,2,67,6,4,1,2.5,0,0,34,Prof. Mani,mentor.manjunath@example.com,parent.aniket.sharma@example.com
+1019,Karan Menon,karan.menon@student.example.com,79,4,38,3,2,1,1.8,1,0,50,Prof. Mani,mentor.manjunath@example.com,parent.karan.menon@example.com
+1020,Amit Iyer,amit.iyer@student.example.com,1,81,9,5,2,0,0.3,1,1,31,Prof Harsha,mentor.manjunath@example.com,parent.amit.iyer@example.com
+1021,Diya Singh,diya.singh@student.example.com,84,58,31,2,4,1,1.5,1,1,86,Prof. Mani,mentor.manjunath@example.com,parent.diya.singh@example.com
+1022,Sana Chopra,sana.chopra@student.example.com,56,50,70,4,6,1,2.5,1,0,19,Prof Harsha,mentor.manjunath@example.com,parent.sana.chopra@example.com
+1023,Isha Kumar,isha.kumar@student.example.com,28,100,24,4,6,0,0.4,1,0,47,Prof. Manjunath,mentor.manjunath@example.com,parent.isha.kumar@example.com
+1024,Aniket Verma,aniket.verma@student.example.com,27,24,2,5,4,1,0.6,1,0,99,Prof Harsha,mentor.manjunath@example.com,parent.aniket.verma@example.com
+1025,Richa Verma,richa.verma@student.example.com,96,29,15,2,6,0,0.0,0,1,31,Shravanth,mentor.manjunath@example.com,parent.richa.verma@example.com
+1026,Aditi Bhatt,aditi.bhatt@student.example.com,97,16,8,1,6,1,4.1,0,1,97,Dr Rahul Poojary,mentor.manjunath@example.com,parent.aditi.bhatt@example.com
+1027,Meera Joshi,meera.joshi@student.example.com,10,78,36,3,8,0,4.6,1,0,40,Shravanth,mentor.manjunath@example.com,parent.meera.joshi@example.com
+1028,Siddharth Sharma,siddharth.sharma@student.example.com,29,97,4,4,8,0,1.7,1,1,83,Dr Rahul Poojary,mentor.manjunath@example.com,parent.siddharth.sharma@example.com
+1029,Vishal Menon,vishal.menon@student.example.com,69,87,90,5,3,0,2.2,1,0,46,Prof. Manjunath,mentor.manjunath@example.com,parent.vishal.menon@example.com
+1030,Arjun Gupta,arjun.gupta@student.example.com,69,27,78,3,6,1,3.1,1,0,20,Prof. Mani,mentor.manjunath@example.com,parent.arjun.gupta@example.com
+1031,Manish Gupta,manish.gupta@student.example.com,49,64,73,3,5,0,1.2,1,0,76,Shravanth,mentor.manjunath@example.com,parent.manish.gupta@example.com
+1032,Grishma Bhatt,grishma.bhatt@student.example.com,86,21,24,5,5,1,0.4,0,1,33,Shravanth,mentor.manjunath@example.com,parent.grishma.bhatt@example.com
+1033,Nikhil Chopra,nikhil.chopra@student.example.com,71,22,20,3,7,0,4.0,1,1,16,Prof Harsha,mentor.manjunath@example.com,parent.nikhil.chopra@example.com
+1034,Sameer Nair,sameer.nair@student.example.com,60,8,22,5,3,0,2.8,1,0,60,Prof. Mani,mentor.manjunath@example.com,parent.sameer.nair@example.com
+1035,Aditi Kumar,aditi.kumar@student.example.com,52,10,35,0,3,1,0.7,0,1,69,Dr Rahul Poojary,mentor.manjunath@example.com,parent.aditi.kumar@example.com
+1036,Isha Menon,isha.menon@student.example.com,85,64,3,5,3,0,4.1,1,0,95,Prof. Manjunath,mentor.manjunath@example.com,parent.isha.menon@example.com
+1037,Harsh Singh,harsh.singh@student.example.com,13,96,82,6,3,1,3.2,0,0,80,Prof. Mani,mentor.manjunath@example.com,parent.harsh.singh@example.com
+1038,Grishma Nair,grishma.nair@student.example.com,68,30,0,1,2,0,2.0,1,1,86,Dr Rahul Poojary,mentor.manjunath@example.com,parent.grishma.nair@example.com
+1039,Vikram Sharma,vikram.sharma@student.example.com,5,47,31,2,6,1,3.4,1,0,8,Prof Harsha,mentor.manjunath@example.com,parent.vikram.sharma@example.com
+1040,Aarav Verma,aarav.verma@student.example.com,59,30,30,5,7,0,1.4,1,1,38,Dr Rahul Poojary,mentor.manjunath@example.com,parent.aarav.verma@example.com
+1041,Nikhil Sharma,nikhil.sharma@student.example.com,12,8,96,0,4,1,1.9,0,1,100,Prof. Manjunath,mentor.manjunath@example.com,parent.nikhil.sharma@example.com
+1042,Rohan Joshi,rohan.joshi@student.example.com,96,100,50,0,5,0,2.4,1,0,94,Shravanth,mentor.manjunath@example.com,parent.rohan.joshi@example.com
+1043,Isha Agarwal,isha.agarwal@student.example.com,0,14,92,4,3,0,2.2,1,0,66,Prof. Mani,mentor.manjunath@example.com,parent.isha.agarwal@example.com
+1044,Aditya Joshi,aditya.joshi@student.example.com,31,95,62,4,0,1,4.1,1,1,30,Prof. Mani,mentor.manjunath@example.com,parent.aditya.joshi@example.com
+1045,Tanvi Mehta,tanvi.mehta@student.example.com,10,11,24,4,7,1,2.5,1,0,73,Shravanth,mentor.manjunath@example.com,parent.tanvi.mehta@example.com
+1046,Aarav Reddy,aarav.reddy@student.example.com,88,29,38,3,0,0,2.0,0,1,25,Prof. Manjunath,mentor.manjunath@example.com,parent.aarav.reddy@example.com
+1047,Karan Patel,karan.patel@student.example.com,48,0,4,4,8,1,3.3,0,1,53,Prof. Manjunath,mentor.manjunath@example.com,parent.karan.patel@example.com
+1048,Diya Singh,diya.singh@student.example.com,36,91,32,2,4,1,3.1,0,0,69,Prof Harsha,mentor.manjunath@example.com,parent.diya.singh@example.com
+1049,Siddharth Agarwal,siddharth.agarwal@student.example.com,97,60,71,1,2,1,1.6,1,0,70,Prof Harsha,mentor.manjunath@example.com,parent.siddharth.agarwal@example.com

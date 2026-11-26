@@ -1,0 +1,12 @@
+streamlit==1.50.0
+pandas==2.3.3
+numpy==1.26.4
+scikit-learn==1.7.2
+joblib==1.5.2
+shap==0.51.0
+fpdf2==2.8.8
+Jinja2==3.1.6
+plotly==6.6.0
+pytest==9.1.1
+python-dotenv==1.1.1
+ruff==0.17.5

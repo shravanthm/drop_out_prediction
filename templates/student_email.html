@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333333; margin: 0; padding: 20px; }
+  .card { max-width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 8px; padding: 24px; }
+  .header { border-bottom: 2px solid #0366d6; padding-bottom: 12px; margin-bottom: 16px; }
+  .header h2 { margin: 0; color: #0366d6; font-size: 20px; }
+  .highlight-box { background: #f6f8fa; border-left: 4px solid #0366d6; padding: 12px 16px; margin: 16px 0; border-radius: 0 4px 4px 0; }
+  .action-list { margin: 12px 0; padding-left: 20px; }
+  .mentor-box { background: #eef5fc; padding: 12px 16px; border-radius: 6px; margin-top: 16px; }
+  .footer { margin-top: 24px; font-size: 12px; color: #6a737d; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h2>Academic Support & Mentorship Check-In</h2>
+  </div>
+  <p>Dear {{ student_name }},</p>
+  <p>We are reaching out from the Academic Support Team. Based on your recent evaluation in <strong>{{ internal_name }}</strong>, our learning analytics system noted a few areas where additional support could help you succeed this semester.</p>
+  
+  <div class="highlight-box">
+    <strong>Key observations from this period:</strong>
+    <ul style="margin: 8px 0 0 0; padding-left: 20px;">
+      {% for factor in top_factors %}
+      <li>{{ factor }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <p>College can be challenging, and experiencing academic ups and downs is completely normal. Our priority is to ensure you have the resources and guidance you need.</p>
+
+  <strong>Recommended next steps:</strong>
+  <ol class="action-list">
+    <li><strong>Meet with your mentor:</strong> Schedule a 15-minute 1-on-1 counseling session to discuss course challenges and study strategies.</li>
+    <li><strong>Academic resource access:</strong> Take advantage of department remedial sessions and digital library study materials.</li>
+    <li><strong>Reply to this email:</strong> Simply reply directly to this email to share any personal, academic, or health constraints affecting your coursework. Your response will go directly to your mentor.</li>
+  </ol>
+
+  <div class="mentor-box">
+    <strong>Assigned Faculty Mentor:</strong> {{ mentor_name }}<br>
+    <strong>Mentor Contact:</strong> <a href="mailto:{{ mentor_email }}">{{ mentor_email }}</a>
+  </div>
+
+  <p>We believe in your potential and are here to support your academic journey.</p>
+  <p>Warm regards,<br><strong>Academic Mentorship Cell</strong></p>
+  <div class="footer">Confidential Academic Notification • In accordance with Institutional Data Protection & Mentorship Policy</div>
+</div>
+</body>
+</html>

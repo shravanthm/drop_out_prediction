@@ -1,0 +1,18 @@
+Dear Parent / Guardian of {{ student_name }},
+
+We are writing to share a brief academic progress update regarding your ward, {{ student_name }}, following recent {{ internal_name }} reviews.
+
+Our academic mentoring team observed that {{ student_name }} is experiencing academic challenges that would benefit from collaborative guidance:
+
+{% for factor in top_factors %}
+- {{ factor }}
+{% endfor %}
+
+We encourage you to connect directly with your ward's faculty mentor:
+Mentor: {{ mentor_name }}
+Email: {{ mentor_email }}
+
+Thank you for your partnership in supporting {{ student_name }}'s education.
+
+Warm regards,
+Department of Academic Affairs

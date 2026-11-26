@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #24292e; margin: 0; padding: 20px; }
+  .card { max-width: 650px; margin: 0 auto; background: #ffffff; border: 1px solid #d1d5da; border-radius: 8px; padding: 24px; }
+  .header { border-bottom: 2px solid #d73a49; padding-bottom: 12px; margin-bottom: 16px; }
+  .header h2 { margin: 0; color: #cb2431; font-size: 20px; }
+  .metrics-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  .metrics-table th, .metrics-table td { border: 1px solid #e1e4e8; padding: 8px 12px; text-align: left; }
+  .metrics-table th { background: #f6f8fa; }
+  .badge { display: inline-block; padding: 2px 8px; font-size: 12px; font-weight: 600; border-radius: 12px; background: #ffeef0; color: #cb2431; }
+  .action-box { background: #fffbdd; border-left: 4px solid #f9c513; padding: 12px 16px; margin: 16px 0; border-radius: 0 4px 4px 0; }
+  .footer { margin-top: 24px; font-size: 12px; color: #6a737d; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h2>Academic Early Warning Briefing: {{ student_name }}</h2>
+  </div>
+  <p>Dear {{ mentor_name }},</p>
+  <p>The academic early-warning system has flagged your mentee, <strong>{{ student_name }}</strong> (ID: <code>{{ student_id }}</code>), for review following <strong>{{ internal_name }}</strong> evaluations.</p>
+
+  <table class="metrics-table">
+    <tr>
+      <th>Risk Classification</th>
+      <td><span class="badge">{{ risk_tier }}</span> (Flagged in {{ persistence_count }} evaluation cycles)</td>
+    </tr>
+    <tr>
+      <th>Longitudinal Trend</th>
+      <td><strong>{{ trend }}</strong> {% if delta_prob is not none %}(Probability Δ: {{ '%+.2f' % (delta_prob * 100) }}%){% endif %}</td>
+    </tr>
+    <tr>
+      <th>Key Metrics</th>
+      <td>Attendance: <strong>{{ attendance }}%</strong> | Math: <strong>{{ math }}</strong> | English: <strong>{{ english }}</strong> | Science: <strong>{{ science }}</strong></td>
+    </tr>
+  </table>
+
+  <strong>Primary Model Factors:</strong>
+  <ul>
+    {% for factor in top_factors %}
+    <li>{{ factor }}</li>
+    {% endfor %}
+  </ul>
+
+  <div class="action-box">
+    <strong>Recommended Mentor Action:</strong>
+    <ul style="margin: 6px 0 0 0; padding-left: 20px;">
+      <li>Schedule an individual mentoring meeting with {{ student_name }} before <strong>{{ follow_up_date }}</strong>.</li>
+      <li>Review academic bottlenecks and attendance patterns.</li>
+      <li>Record outcomes in the Student Support Log for continuity.</li>
+    </ul>
+  </div>
+
+  <p>Student Contact: <a href="mailto:{{ student_email }}">{{ student_email }}</a></p>
+  <p>Best regards,<br><strong>Dean of Academic Affairs & Support Cell</strong></p>
+  <div class="footer">Strictly Confidential • Faculty Mentorship Advisory</div>
+</div>
+</body>
+</html>
